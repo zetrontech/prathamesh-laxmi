@@ -32,7 +32,7 @@ export const venue = {
 export const media = {
   openingVideo: '/media/prathamesh-laxmi-opening.mp4',
   openingPoster: '/images/entrance-first-frame.jpg',
-  song: '/media/prathamesh-laxmi-music.mp3',
+  song: '/media/mangalashtaka.mp3',
   hero: '/images/hero-temple.jpg',
   ceremony: '/images/painting-1.jpg',
   footer: '/images/footer-art.jpg',
@@ -59,7 +59,7 @@ export const events = [
     tag: 'Prathamesh’s family',
     note: 'Turmeric, laughter and the people closest to us.',
     icon: '✦',
-    mapsLink: 'https://www.google.com/maps/search/?api=1&query=Ganesh+Nagar+Kegaon+Road+Uran+Maharashtra',
+    mapsLink: 'https://maps.app.goo.gl/w3hut8rtURnDb7Mi9?g_st=aw',
   },
   {
     name: 'Wedding',
